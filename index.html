@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LMS Frontend</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"> <!-- Link to CSS file -->
+</head>
+<body>
+    <div class="container mt-5">
+        <h1 class="text-center mb-5">Library Management System</h1>
+
+        <!-- Landing Section for choosing login or register -->
+        <div id="landing-section" class="text-center">
+            <h3>Welcome to the Library System</h3>
+            <p>Select an option to get started:</p>
+            <button type="button" id="goToLoginBtn" class="btn btn-primary mx-2">Login</button>
+            <button type="button" id="goToRegisterBtn" class="btn btn-secondary mx-2">Register</button>
+        </div>
+
+        <!-- Registration Form -->
+        <div id="register-section" class="mt-5 d-none">
+            <h3 class="text-center">Register</h3>
+            <form id="registerForm" class="form-style">
+                <div class="form-group">
+                    <label for="reg-username">Username:</label>
+                    <input type="text" id="reg-username" class="form-control" placeholder="Enter username" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-email">Email:</label>
+                    <input type="email" id="reg-email" class="form-control" placeholder="example@gmail.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-password">Password:</label>
+                    <input type="password" id="reg-password" class="form-control" placeholder="Enter password" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Address:</label>
+                    <input type="text" id="address" class="form-control" placeholder="Enter address" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number:</label>
+                    <input type="text" id="phone" class="form-control" placeholder="Enter phone number" maxlength="10" required>
+                </div>
+                <div class="form-group">
+                    <label for="role">Role:</label>
+                    <select id="role" class="form-control">
+                        <option value="user">User</option>
+                        <option value="librarian">Librarian</option>
+                    </select>
+                </div>
+                <button type="button" id="registerBtn" class="btn btn-primary btn-block">Register</button>
+            </form>
+        </div>
+
+        <!-- Login Form -->
+        <div id="login-section" class="mt-5 d-none">
+            <h3 class="text-center">Login</h3>
+            <form id="loginForm" class="form-style">
+                <div class="form-group">
+                    <label for="login-username">Username:</label>
+                    <input type="text" id="login-username" class="form-control" placeholder="Enter username" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password:</label>
+                    <input type="password" id="login-password" class="form-control" placeholder="Enter password" required>
+                </div>
+                <button type="button" id="loginBtn" class="btn btn-primary btn-block">Login</button>
+            </form>
+        </div>
+
+        <!-- User Management Section -->
+        <div id="user-section" class="mt-5 d-none">
+            <h3 class="text-center">Welcome User</h3>
+            <div id="user-book-list" class="list-group mb-4"></div>
+            <div class="mt-4">
+                <h4>Borrow/Return Book</h4>
+                <form id="borrowReturnFormUser">
+                    <div class="form-group">
+                        <label for="userBookId">Book ID:</label>
+                        <input type="text" id="userBookId" class="form-control" placeholder="Enter book ID" required>
+                    </div>
+                    <div class="text-center">
+                        <button type="button" id="borrowBookBtnUser" class="btn btn-success mx-2">Borrow</button>
+                        <button type="button" id="returnBookBtnUser" class="btn btn-warning mx-2">Return</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Librarian Management Section -->
+        <div id="librarian-section" class="mt-5 d-none">
+            <h3 class="text-center">Welcome Librarian</h3>
+            <div id="librarian-book-list" class="list-group mb-4"></div>
+            
+            <!-- Add Book Form -->
+            <div class="mt-4">
+                <h4>Add a Book</h4>
+                <form id="manageBookFormLibrarian" class="form-style">
+                    <div class="form-group">
+                        <label for="newBookTitle">Title:</label>
+                        <input type="text" id="newBookTitle" class="form-control" placeholder="Enter book title" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="newBookAuthor">Author:</label>
+                        <input type="text" id="newBookAuthor" class="form-control" placeholder="Enter book author" required>
+                    </div>
+                    <button type="button" id="addBookBtn" class="btn btn-primary btn-block">Add Book</button>
+                </form>
+            </div>
+
+            <!-- Remove Book Form -->
+            <div class="mt-4">
+                <h4>Remove a Book</h4>
+                <form id="removeBookFormLibrarian" class="form-style">
+                    <div class="form-group">
+                        <label for="librarianBookId">Book ID to Remove:</label>
+                        <input type="text" id="librarianBookId" class="form-control" placeholder="Enter book ID to remove" required>
+                    </div>
+                    <button type="button" id="removeBookBtn" class="btn btn-danger btn-block">Remove Book</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

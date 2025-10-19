@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.form-style {
+    background-color: #f8f9fa; /* Light background for forms */
+    border: 1px solid #ced4da; /* Border around forms */
+    border-radius: 5px; /* Rounded corners */
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.btn {
+    transition: background-color 0.3s, transform 0.2s; /* Smooth transitions for buttons */
+}
+
+.btn:hover {
+    background-color: #0056b3; /* Darker background on hover */
+    transform: translateY(-2px); /* Lift effect on hover */
+}
+
+.list-group-item {
+    border: 1px solid #dee2e6; /* Border around list items */
+    border-radius: 5px; /* Rounded corners for list items */
+}
+
+.list-group-item:hover {
+    background-color: #f0f0f0; /* Light gray background on hover */
+}
+
+.mt-5 {
+    margin-top: 3rem !important; /* Custom spacing */
+}
+
+.text-primary {
+    color: #007bff !important; /* Custom primary color */
+}
